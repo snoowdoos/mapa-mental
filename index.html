@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mapa Mental: Equilíbrio Químico</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ <div class="header">
+        <h1>🧪 Mapa Mental - Equilíbrio Químico</h1>
+        <p>Explore os conceitos fundamentais do equilíbrio químico através de um mapa mental interativo e moderno. Clique nos elementos para destacá-los!</p>
+    </div>
+    <div class="container">
+        <!-- Centro do mapa mental -->
+        <div class="centro">
+            <div class="balanca">⚖️</div>
+            <div>EQUILÍBRIO<br>QUÍMICO</div>
+        </div>
+
+        <!-- Linhas conectoras -->
+        <div class="linha linha1"></div>
+        <div class="linha linha2"></div>
+        <div class="linha linha3"></div>
+        <div class="linha linha4"></div>
+        <div class="linha linha5"></div>
+        <div class="linha linha6"></div>
+
+        <!-- Ramo 1: Conceito -->
+        <section class="ramo conceito" tabindex="0" aria-labelledby="conceito-title">
+            <h3 id="conceito-title"><span class="icon" aria-hidden="true">🔄</span> Conceito</h3>
+            <p><strong>Reações Reversíveis:</strong></p>
+            <div class="formula">A + B <span class="equilibrio-seta">⇌</span> C + D</div>
+            <p><span class="destaque">Estado Dinâmico</span></p>
+            <p>V<sub>direta</sub> = V<sub>inversa</sub></p>
+            <div class="exemplo">
+                <strong>Exemplo:</strong> N₂ + 3H₂ ⇌ 2NH₃<br>
+                Síntese da amônia - processo contínuo
+            </div>
+        </section>
+
+        <!-- Ramo 2: Constante de Equilíbrio -->
+        <section class="ramo constante" tabindex="0" aria-labelledby="constante-title">
+            <h3 id="constante-title"><span class="icon" aria-hidden="true">🧮</span> Constante de Equilíbrio</h3>
+            <div class="formula">
+                K<sub>c</sub> = [C]<sup>c</sup>[D]<sup>d</sup> / [A]<sup>a</sup>[B]<sup>b</sup>
+            </div>
+            <div class="formula">
+                K<sub>p</sub> = P<sub>C</sub><sup>c</sup>P<sub>D</sub><sup>d</sup> / P<sub>A</sub><sup>a</sup>P<sub>B</sub><sup>b</sup>
+            </div>
+            <p><strong>Interpretação:</strong></p>
+            <p>• K > 1: favorece produtos</p>
+            <p>• K < 1: favorece reagentes</p>
+            <div class="exemplo">
+                <strong>Exemplo:</strong> Para H₂ + I₂ ⇌ 2HI<br>
+                K<sub>c</sub> = 54,3 a 700K (favorece HI)
+            </div>
+        </section>
+
+        <!-- Ramo 3: Princípio de Le Chatelier -->
+        <section class="ramo principio" tabindex="0" aria-labelledby="principio-title">
+            <h3 id="principio-title"><span class="icon" aria-hidden="true">🎯</span> Princípio de Le Chatelier</h3>
+            <p><strong>Perturbações:</strong></p>
+            <p>🧪 <strong>Concentração:</strong> ↑[reagente] → direita</p>
+            <p>🌡️ <strong>Temperatura:</strong> ↑T → endotérmica</p>
+            <p>📏 <strong>Pressão:</strong> ↑P → menor volume</p>
+            <div class="exemplo">
+                <strong>Exemplo:</strong> 2SO₂ + O₂ ⇌ 2SO₃ + calor<br>
+                ↑Pressão → mais SO₃ (3→2 mols)<br>
+                ↑Temperatura → menos SO₃ (exotérmica)
+            </div>
+        </section>
+
+        <!-- Ramo 4: Expressão Matemática -->
+        <section class="ramo expressao" tabindex="0" aria-labelledby="expressao-title">
+            <h3 id="expressao-title"><span class="icon" aria-hidden="true">📐</span> Expressão Matemática</h3>
+            <p><strong>Reação Genérica:</strong></p>
+            <div class="formula">
+                aA + bB <span class="equilibrio-seta">⇌</span> cC + dD
+            </div>
+            <p><span class="destaque">Regra Importante:</span></p>
+            <p>Sólidos e líquidos puros <strong>NÃO</strong> entram na expressão</p>
+            <div class="exemplo">
+                <strong>Exemplo:</strong> CaCO₃(s) ⇌ CaO(s) + CO₂(g)<br>
+                K<sub>c</sub> = [CO₂] (apenas o gás)
+            </div>
+        </section>
+
+        <!-- Ramo 5: Aplicações -->
+        <section class="ramo aplicacoes" tabindex="0" aria-labelledby="aplicacoes-title">
+            <h3 id="aplicacoes-title"><span class="icon" aria-hidden="true">🏭</span> Aplicações</h3>
+            <p><strong>Indústria:</strong></p>
+            <p>🏭 <strong>Amônia:</strong> Processo Haber-Bosch</p>
+            <p>⚗️ <strong>Ácido Sulfúrico:</strong> Processo de contato</p>
+            <p><strong>Sistemas Biológicos:</strong></p>
+            <p>🩸 <strong>Hemoglobina:</strong> Hb + O₂ ⇌ HbO₂</p>
+            <div class="exemplo">
+                <strong>Exemplo:</strong> Em altas altitudes, menos O₂ disponível desloca equilíbrio da hemoglobina para esquerda
+            </div>
+        </section>
+
+        <!-- Ramo 6: Gráficos -->
+        <section class="ramo graficos" tabindex="0" aria-labelledby="graficos-title">
+            <h3 id="graficos-title"><span class="icon" aria-hidden="true">📊</span> Gráficos</h3>
+            <p>Concentração vs. tempo</p>
+            <div class="grafico" aria-label="Gráfico de concentração versus tempo mostrando equilíbrio e deslocamentos">
+                <svg viewBox="0 0 220 100" role="img" aria-hidden="false">
+                    <!-- Eixos -->
+                    <line x1="20" y1="90" x2="200" y2="90" stroke="#555" stroke-width="1"/>
+                    <line x1="20" y1="90" x2="20" y2="10" stroke="#555" stroke-width="1"/>
+                    <!-- Linha concentração reagente -->
+                    <path d="M20 80 Q60 40 100 50 T180 50" fill="none" stroke="#1976d2" stroke-width="3" />
+                    <!-- Linha concentração produto -->
+                    <path d="M20 20 Q60 60 100 50 T180 50" fill="none" stroke="#d32f2f" stroke-width="3" />
+                    <!-- Linha equilíbrio pontilhada -->
+                    <line x1="100" y1="50" x2="180" y2="50" class="linha-equilibrio" />
+                    <!-- Legendas -->
+                    <text x="185" y="45" font-size="12" fill="#d32f2f">Produto</text>
+                    <text x="185" y="85" font-size="12" fill="#1976d2">Reagente</text>
+                    <!-- Eixos labels -->
+                    <text x="110" y="105" font-size="10" fill="#555">Tempo</text>
+                    <text x="5" y="15" font-size="10" fill="#555">Conc.</text>
+                </svg>
+            </div>
+            <p class="exemplo"><strong>Exemplo:</strong> Ajuste de concentração até equilíbrio</p>
+        </section>
+    </div>
+</body>
+</html>
